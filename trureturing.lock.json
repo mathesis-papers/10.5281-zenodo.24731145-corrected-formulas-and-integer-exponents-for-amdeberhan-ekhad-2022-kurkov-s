@@ -2,8 +2,8 @@
   "schema": "trureturing-books.lock.v1",
   "repo": "the-omega-institute/trureturing",
   "branch": "dev",
-  "commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
-  "pinned_at": "2026-11-08T12:32:04Z",
+  "commit": "d4be8f5740cd3d11db5b1d00c33442d0cfdbd1b3",
+  "pinned_at": "2026-12-01T07:04:22Z",
   "declarations": {
     "D5/S1/Recurrence/Algebraic/KurkovNestedStirlingIdentity.result": {
       "module": "D5/S1/Recurrence/Algebraic/KurkovNestedStirlingIdentity",
