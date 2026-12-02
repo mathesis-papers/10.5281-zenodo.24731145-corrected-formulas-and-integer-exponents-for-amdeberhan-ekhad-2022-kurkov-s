@@ -35,15 +35,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/kurk396563/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24731145-corrected-formulas-and-integer-exponents-for-amdeberhan-ekhad-2022-kurkov-s/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/kurk396563/kurk396563/zh/) · [Read in English](https://papers.trureturing.org/kurk396563/kurk396563/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24731145-corrected-formulas-and-integer-exponents-for-amdeberhan-ekhad-2022-kurkov-s/kurk396563/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24731145-corrected-formulas-and-integer-exponents-for-amdeberhan-ekhad-2022-kurkov-s/kurk396563/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/kurk396563/kurk396563/slides/) ([sources](books/kurk396563/slides/)) · [Videos](https://papers.trureturing.org/kurk396563/kurk396563/films/) ([sources](books/kurk396563/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24731145-corrected-formulas-and-integer-exponents-for-amdeberhan-ekhad-2022-kurkov-s/kurk396563/slides/) ([sources](books/kurk396563/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24731145-corrected-formulas-and-integer-exponents-for-amdeberhan-ekhad-2022-kurkov-s/kurk396563/films/) ([sources](books/kurk396563/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/kurk396563/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24731145-corrected-formulas-and-integer-exponents-for-amdeberhan-ekhad-2022-kurkov-s/mathesis-materials.json).
 
 ## Book and formalization
 
